@@ -23,6 +23,8 @@ I'm a software developer at **Elites Pro Academy** and a **B.Sc. Computer Scienc
 ### Featured software
 
 - **[Classroom Desk](https://github.com/Fawzankhan-404/Classroom-Desk)** <sub>OPEN SOURCE · EDUCATION · MCP</sub><br/>Google Classroom × ChatGPT integration for working with classroom information.
+- **[OpenPocket](https://github.com/Fawzankhan-404/browser-everyday-toolkit)** <sub>LOCAL-FIRST · DEVELOPER TOOLS</sub><br/>A free browser toolbox for JSON, text, encoding, passwords, UUIDs, timestamps, and hashes. [Open the app →](https://fawzankhan-404.github.io/browser-everyday-toolkit/)
+- **[LeanBrowse — Agent Browser Workflow](https://github.com/Fawzankhan-404/agent-browser-workflow)** <sub>OPEN SOURCE · AGENT SKILL · BROWSER WORKFLOW</sub><br/>A reusable skill that helps coding agents keep browser inspection focused and avoid unnecessary page output.
 - **[Jarvis404](https://fawzankhan-404.github.io/#projects)** <sub>PERSONAL AI · AUTOMATION</sub><br/>Personal assistant exploring natural computer interaction and useful automation.
 - **[ConnectPeace](https://fawzankhan-404.github.io/#projects)** <sub>PRIVACY · COMMUNICATION</sub><br/>Privacy-focused communication designed for more discreet digital connection.
 - **[Sarah AI](https://fawzankhan-404.github.io/#projects)** <sub>CONVERSATIONAL AI · VOICE</sub><br/>Conversational assistant exploring natural voice interaction.
